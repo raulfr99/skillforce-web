@@ -61,6 +61,16 @@ export const services = [
       'Suite integral para la administración del capital humano: nómina, seguridad social y timbrado. Procesamos más de 25,000 nóminas mensualmente y calculamos nóminas de más de 3,000 empleados en 3 minutos.',
     sections: [
       {
+        title: 'SkillForce Bio',
+        items: [
+          'Biometría facial con inteligencia artificial',
+          'Checa asistencia desde cualquier dispositivo inteligente (tablet, smartphone, laptop)',
+          'Gestiona las incidencias de tus colaboradores y envíalas directamente al sistema que procesa la nómina',
+          'Anticipa incidencias como vacaciones, incapacidades y permisos',
+          'Genera reportes de incidencias, asistencias y ubicaciones de tus colaboradores',
+        ],
+      },
+      {
         title: 'SkillForce Payroll',
         items: [
           'Optimización de tiempos en cálculo y procesamiento de nómina',
@@ -137,6 +147,16 @@ export const services = [
           'Vinculación con perfiles de puesto y nómina',
         ],
       },
+      {
+        title: 'SkillForce Compliance',
+        items: [
+          'Herramienta de apoyo para el cumplimiento de obligaciones fiscales ante tus clientes',
+          'Módulo fijo: expediente jurídico de alta (acta constitutiva, poderes, identificaciones)',
+          'Módulo dinámico: entregas periódicas (seguridad social, declaraciones, informes al IMSS, Infonavit, UIF)',
+          'Registro del cumplimiento de los requisitos establecidos por la autoridad',
+          'Visibilidad gráfica y amigable del alcance para toma oportuna de decisiones',
+        ],
+      },
     ],
   },
   {
@@ -186,29 +206,20 @@ export const suite = [
     tagline: '25,000 nóminas al mes · 3,000 empleados en 3 min',
   },
   {
-    name: 'Tesorería',
-    to: '/servicios/tesoreria',
-    variant: 'solid',
-    span: 'md:col-span-1 md:row-span-1',
-    tagline: 'Timbrado ilimitado',
-  },
-  {
     name: 'SkillForce Bio',
-    to: '/servicios/talento',
+    to: '/servicios/capital-humano',
     variant: 'image',
     span: 'md:col-span-2 md:row-span-1',
-    tagline: 'Expediente digital RIGA del candidato',
+    tagline: 'Biometría facial con IA · asistencia multi-dispositivo',
     image:
       'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80',
   },
   {
     name: 'Procesos Operativos',
     to: '/servicios/servicios-complementarios',
-    variant: 'image',
-    span: 'md:col-span-1 md:row-span-1',
+    variant: 'solid',
+    span: 'md:col-span-2 md:row-span-1',
     tagline: 'Flujos y cumplimiento',
-    image:
-      'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80',
   },
   {
     name: 'Servicios complementarios',

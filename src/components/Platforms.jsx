@@ -52,9 +52,9 @@ const benefits = [
   {
     code: 'A.02',
     icon: IconAI,
-    title: 'RIGA, el robot',
-    desc: 'Clasifica expedientes digitales automáticamente, con lectura asistida por IA.',
-    metric: '1,200 docs / hora',
+    title: 'SkillForce Compliance',
+    desc: 'Módulo fijo y dinámico para el cumplimiento fiscal: expediente jurídico y seguimiento de obligaciones periódicas.',
+    metric: 'IMSS · Infonavit · UIF',
   },
   {
     code: 'A.03',
